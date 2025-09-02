@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Clash Royale - Inicio</title>
+  <link href="css/style.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" href="img/icon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <nav id="nav_inicio">
+      <div id="contenido_nav">
+        <a href="index.html"><img id="logo" src="img/logo.jpg" alt="Logo"></a>
+        <ul>
+          <li>
+            <a href="index.html">Inicio</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="index.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="cartas.html" class="seleccionado">Cartas</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="cartas.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="estrategias.html">Estrategias</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="estrategias.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="noticias.html">Noticias</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="noticias.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="tienda.html">Tienda</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="tienda.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div id="registro_login">
+        <input type="checkbox" id="login">
+        <label for="login" id="label_login">Login</label>
+        <label for="registro" id="label_registro">Registrarse</label>
+        <input type="checkbox" id="registro">
+        <div id="login_form" class="form_usuario">
+          <h3>Iniciar Sesión</h3>
+          <form>
+            <label for="usuario_login">Usuario:</label>
+            <input type="text" id="usuario_login" required>
+            <label for="contraseña_login">Contraseña:</label>
+            <input type="password" id="contraseña_login" required>
+            <input type="submit" value="Iniciar Sesión">
+          </form>
+        </div>
+        <div id="registro_form" class="form_usuario">
+          <h3>Registrarse</h3>
+          <form>
+            <label for="usuario_registro">Usuario:</label>
+            <input type="text" id="usuario_registro" required>
+            <label for="contraseña_registro">Contraseña:</label>
+            <input type="password" id="contraseña_registro" required>
+            <input type="submit" value="Iniciar Sesión">
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="banner">
+      <img src="img/banner_cartas.webp" alt="Banner Cartas">
+      <h2>Cartas</h2>
+    </section>
+    <nav id="nav_cartas">
+      <section id="tipo_cartas">
+        <ul>
+          <li><a href="#">Todas</a></li>
+          <li><a href="#">Tropas</a></li>
+          <li><a href="#">Hechizos</a></li>
+          <li><a href="#">Estructuras</a></li>
+          <li><a href="#">Torres</a></li>
+        </ul>
+      </section>
+      <section id="buscar_cartas">
+        <input type="text" placeholder="Buscar cartas...">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </section>
+    </nav>
+    <div id="header_cartas">
+      <div>
+        <h3>Cartas</h3>
+        <p>Cantidad: </p>
+      </div>
+      <div id="derecha_header_cartas">
+        <h2>Todas</h2>
+      </div>
+    </div>
+    <section id="cartas">
+      <div class="caja_cartas">
+        <div class="carta comun">
+          <div class="frente" id="esbirros_frente">
+            <h3>Esbirros</h3>
+          </div>
+          <div class="atras" id="esbirros_atras">
+            <h3>Esbirros</h3>
+            <p>Elixir: 3</p>
+            <p>Vida: 230</p>
+            <p>Daño: 117</p>
+            <p>Tipo: Tropa</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta especial">
+          <div class="frente" id="lanzad_frente">
+            <h3>Lanzadardos</h3>
+          </div>
+          <div class="atras" id="lanzad_atras">
+            <h3>Lanzadardos</h3>
+            <p>Elixir: 3</p>
+            <p>Vida: 261</p>
+            <p>Daño: 156</p>
+            <p>Tipo: Tropa</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta epico">
+          <div class="frente" id="bruja_frente">
+            <h3>Bruja</h3>
+          </div>
+          <div class="atras" id="bruja_atras">
+            <h3>Bruja</h3>
+            <p>Elixir: 5</p>
+            <p>Vida: 839</p>
+            <p>Daño: 135</p>
+            <p>Tipo: Tropa</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta legendario">
+          <div class="frente" id="magoele_frente">
+            <h3>Mago electrico</h3>
+          </div>
+          <div class="atras" id="magoele_atras">
+            <h3>Mago electrico</h3>
+            <p>Elixir: 4</p>
+            <p>Vida: 714</p>
+            <p>Daño: 235</p>
+            <p>Tipo: Tropa</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta campeon">
+          <div class="frente" id="princi_frente">
+            <h3>Principito</h3>
+          </div>
+          <div class="atras" id="princi_atras">
+            <h3>Principito</h3>
+            <p>Elixir: 3</p>
+            <p>Vida: 698</p>
+            <p>Daño: 102</p>
+            <p>Tipo: Tropa</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta comun">
+          <div class="frente" id="flechas_frente">
+            <h3>Flechas</h3>
+          </div>
+          <div class="atras" id="flechas_atras">
+            <h3>Flechas</h3>
+            <p>Elixir: 3</p>
+            <p>Daño: 366</p>
+            <p>Daño a torre: 93</p>
+            <p>Tipo: Hechizo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta especial">
+          <div class="frente" id="terremoto_frente">
+            <h3>Terremoto</h3>
+          </div>
+          <div class="atras" id="terremoto_atras">
+            <h3>Terremoto</h3>
+            <p>Elixir: 3</p>
+            <p>Daño: 243</p>
+            <p>Daño a torre: 156</p>
+            <p>Tipo: Hechizo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta especial">
+          <div class="frente" id="bolafuego_frente">
+            <h3>Bola de fuego</h3>
+          </div>
+          <div class="atras" id="bolafuego_atras">
+            <h3>Bola de fuego</h3>
+            <p>Elixir: 4</p>
+            <p>Daño: 688</p>
+            <p>Daño a torre: 207</p>
+            <p>Tipo: Hechizo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta epico">
+          <div class="frente" id="furia_frente">
+            <h3>Furia</h3>
+          </div>
+          <div class="atras" id="furia_atras">
+            <h3>Furia</h3>
+            <p>Elixir: 2</p>
+            <p>Daño: 895</p>
+            <p>Daño a torre: 270</p>
+            <p>Tipo: Hechizo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta legendario">
+          <div class="frente" id="tronco_frente">
+            <h3>Tronco</h3>
+          </div>
+          <div class="atras" id="tronco_atras">
+            <h3>Tronco</h3>
+            <p>Elixir: 2</p>
+            <p>Daño: 266</p>
+            <p>Daño a torre: 40</p>
+            <p>Tipo: Hechizo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta comun">
+          <div class="frente" id="canon_frente">
+            <h3>Cañón</h3>
+          </div>
+          <div class="atras" id="canon_atras">
+            <h3>Cañón</h3>
+            <p>Elixir: 3</p>
+            <p>Vida: 824</p>
+            <p>Daño: 212</p>
+            <p>Tipo: Estructura</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta comun">
+          <div class="frente" id="torretesla_frente">
+            <h3>Torre Tesla</h3>
+          </div>
+          <div class="atras" id="torretesla_atras">
+            <h3>Torre Tesla</h3>
+            <p>Elixir: 4</p>
+            <p>Vida: 1152</p>
+            <p>Daño: 220</p>
+            <p>Tipo: Estructura</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta especial">
+          <div class="frente" id="torreinfe_frente">
+            <h3>Torre Infernal</h3>
+          </div>
+          <div class="atras" id="torreinfe_atras">
+            <h3>Torre Infernal</h3>
+            <p>Elixir: 5</p>
+            <p>Vida: 1748</p>
+            <p>Daño: 43</p>
+            <p>Tipo: Estructura</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta especial">
+          <div class="frente" id="lapida_frente">
+            <h3>Lápida</h3>
+          </div>
+          <div class="atras" id="lapida_atras">
+            <h3>Lápida</h3>
+            <p>Elixir: 3</p>
+            <p>Vida: 529</p>
+            <p>Daño: 81</p>
+            <p>Tipo: Estructura</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="caja_cartas">
+        <div class="carta epico">
+          <div class="frente" id="ballesta_frente">
+            <h3>Ballesta</h3>
+          </div>
+          <div class="atras" id="ballesta_atras">
+            <h3>Ballesta</h3>
+            <p>Elixir: 6</p>
+            <p>Vida: 1600</p>
+            <p>Daño: 43</p>
+            <p>Tipo: Estructura</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="sociales" id="personas">
+      <p><a href="mailto:alu.melilloa@stmary.edu.ar">Augusto Melillo</a></p>
+      <p><a href="mailto:alu.goldonovoaf@stmary.edu.ar">Franco Gold Novoa</a></p>
+    </div>
+    <div class="sociales">
+      <p>Curso: 3M</p>
+      <p>Saint Mary of the Hills School Sede Pilar</p>
+      <a href="https://stmary.edu.ar" target="_blank"><img id="logocolegio" src="img/stmary.png"
+          alt="Logo de Saint Mary"></a>
+    </div>
+    <div class="sociales" id="iconos">
+      <a href="https://www.instagram.com/stmaryofthehillsschool" target="_blank"><i
+          class="fa-brands fa-instagram"></i></a>
+      <a href="https://youtube.com/@st.maryofthehillsschool1026?si=905SFX67w1_Srx_j" target="_blank"><i
+          class="fa-brands fa-youtube"></i></a>
+      <a href="https://facebook.com/stmaryofthehillsschool" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+    </div>
+  </footer>
+</body>
+
+</html>

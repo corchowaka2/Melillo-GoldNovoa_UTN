@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Clash Royale - Inicio</title>
+  <link href="css/style.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" href="img/icon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <nav id="nav_inicio">
+      <div id="contenido_nav">
+        <a href="index.html"><img id="logo" src="img/logo.jpg" alt="Logo"></a>
+        <ul>
+          <li>
+            <a href="index.html">Inicio</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="index.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="cartas.html">Cartas</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="cartas.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="estrategias.html" class="seleccionado">Estrategias</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="estrategias.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="noticias.html">Noticias</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="noticias.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="tienda.html">Tienda</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="tienda.html#">Sección 1</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div id="registro_login">
+        <input type="checkbox" id="login">
+        <label for="login" id="label_login">Login</label>
+        <label for="registro" id="label_registro">Registrarse</label>
+        <input type="checkbox" id="registro">
+        <div id="login_form" class="form_usuario">
+          <h3>Iniciar Sesión</h3>
+          <form>
+            <label for="usuario_login">Usuario:</label>
+            <input type="text" id="usuario_login" required>
+            <label for="contraseña_login">Contraseña:</label>
+            <input type="password" id="contraseña_login" required>
+            <input type="submit" value="Iniciar Sesión">
+          </form>
+        </div>
+        <div id="registro_form" class="form_usuario">
+          <h3>Registrarse</h3>
+          <form>
+            <label for="usuario_registro">Usuario:</label>
+            <input type="text" id="usuario_registro" required>
+            <label for="contraseña_registro">Contraseña:</label>
+            <input type="password" id="contraseña_registro" required>
+            <input type="submit" value="Iniciar Sesión">
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div id="btn_arena">
+      <label for="check_arena" id="label_arena">Seleccionar Arena</label>
+      <input type="checkbox" id="check_arena">
+      <aside id="seleccionar_arena">
+        <div id="titulo_arena">
+          <h2>Arena</h2>
+        </div>
+        <div id="arenas">
+          <div id="arena_1" class="arena">
+            <a href="estrategias1.html"><img src="img/arenas/arena1/arena1.png" alt="Arena 1"></a>
+            <h2>Estadio duende</h2>
+            <a href="estrategias1.html"><img src="img/arenas/arena1/arena1_trofeos.png" alt="Trofeos Arena 1"></a>
+          </div>
+          <div id="arena_2" class="arena">
+            <a href="estrategias2.html"><img src="img/arenas/arena2/arena2.png" alt="Arena 2"></a>
+            <h2>Foso de huesos</h2>
+            <a href="estrategias2.html"><img src="img/arenas/arena2/arena2_trofeos.png" alt="Trofeos Arena 2"></a>
+          </div>
+          <div id="arena_3" class="arena">
+            <a href="estrategias3.html"><img src="img/arenas/arena3/arena3.png" alt="Arena 3"></a>
+            <h2>Coliseo bárbaro</h2>
+            <a href="estrategias3.html"><img src="img/arenas/arena3/arena3_trofeos.png" alt="Trofeos Arena 3"></a>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <section class="banner">
+      <img src="img/banner_estrategias.jpg" alt="Banner Estrategias">
+      <h2>Estrategias</h2>
+    </section>
+    <section id="estrategias">
+      
+    </section>
+  </main>
+  <footer>
+    <div class="sociales" id="personas">
+      <p><a href="mailto:alu.melilloa@stmary.edu.ar">Augusto Melillo</a></p>
+      <p><a href="mailto:alu.goldonovoaf@stmary.edu.ar">Franco Gold Novoa</a></p>
+    </div>
+    <div class="sociales">
+      <p>Curso: 3M</p>
+      <p>Saint Mary of the Hills School Sede Pilar</p>
+      <a href="https://stmary.edu.ar" target="_blank"><img id="logocolegio" src="img/stmary.png"
+          alt="Logo de Saint Mary"></a>
+    </div>
+    <div class="sociales" id="iconos">
+      <a href="https://www.instagram.com/stmaryofthehillsschool" target="_blank"><i
+          class="fa-brands fa-instagram"></i></a>
+      <a href="https://youtube.com/@st.maryofthehillsschool1026?si=905SFX67w1_Srx_j" target="_blank"><i
+          class="fa-brands fa-youtube"></i></a>
+      <a href="https://facebook.com/stmaryofthehillsschool" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+    </div>
+  </footer>
+</body>
+
+</html>
